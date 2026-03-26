@@ -6,6 +6,10 @@ A 6,000-word guide to developer marketing written for practitioners by a practit
 
 ---
 
+![110 developer marketing guide hero image](./media/110-developer-marketing-guide_1.png)
+![110 developer marketing guide image 2](./media/110-developer-marketing-guide_2.png)
+![110 developer marketing guide image 3](./media/110-developer-marketing-guide_3.png)
+
 ## What is Developer Marketing?
 
 Developer marketing is all you do to get your product adopted by the software developer audience. You market to a very technical, marketing-averse audience. Focus on **educating, enabling, and inspiring** rather than persuading developers to buy.

@@ -4,6 +4,12 @@
 
 ---
 
+![Image](./media/48-the-ultimate-content-marketing-guide-for-saas_1.png)
+![Image](./media/48-the-ultimate-content-marketing-guide-for-saas_2.png)
+![Image](./media/48-the-ultimate-content-marketing-guide-for-saas_3.png)
+![Image](./media/48-the-ultimate-content-marketing-guide-for-saas_4.jpg)
+
+
 ## Overview
 
 Comprehensive guide to building a content marketing strategy that drives inbound leads, organized around awareness stages and content programs.

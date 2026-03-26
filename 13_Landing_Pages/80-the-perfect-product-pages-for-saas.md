@@ -4,6 +4,9 @@
 
 ---
 
+![og:image](./media/https_3A_2F_2Fsubstack-post-media_s3_ama_1.png)
+![twitter:image](./media/https_3A_2F_2Fstartupbusinesstips_substa_2.jpg)
+
 ## Overview
 
 Guide to creating high-converting product pages for SaaS websites. Your product pages should clearly communicate what your product does and why visitors should care.

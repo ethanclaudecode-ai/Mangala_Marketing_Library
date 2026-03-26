@@ -6,6 +6,10 @@
 
 ---
 
+![Image](./media/87-your-guide-to-reverse-trials_0.png)
+![Image](./media/87-your-guide-to-reverse-trials_1.jpg)
+![Image](./media/87-your-guide-to-reverse-trials_4.png)
+
 ## Overview
 
 By Kyle Poyar, with insights from Lauryn Isford (Head of Growth at Airtable). The definitive guide to reverse trials — the hybrid approach that combines freemium and free trial benefits.

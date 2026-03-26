@@ -4,6 +4,10 @@
 
 ---
 
+![Image](./media/51-how-to-create-powerful-saas-lead-magnets_1.png)
+![Image](./media/51-how-to-create-powerful-saas-lead-magnets_2.jpg)
+
+
 ## What is a Lead Magnet?
 
 A lead magnet is a free asset offered in exchange for contact information (typically email). The goal: move visitors from unaware to aware, capture their email, and nurture them.

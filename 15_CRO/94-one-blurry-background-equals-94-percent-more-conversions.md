@@ -6,6 +6,10 @@
 
 ---
 
+![Image](./media/94-one-blurry-background-equals-94-percent-more-conversions_0.jpeg)
+![Image](./media/94-one-blurry-background-equals-94-percent-more-conversions_1.jpg)
+![Image](./media/94-one-blurry-background-equals-94-percent-more-conversions_3.png)
+
 ## Overview
 
 By Tom Orbach (Marketing Ideas). A simple design change — putting a blurred product screenshot behind a sign-up form — dramatically increased conversions.

@@ -4,6 +4,9 @@
 
 ---
 
+![Image](./media/82-pricing-from-wtf-to-wtp_0.png)
+![Image](./media/82-pricing-from-wtf-to-wtp_1.jpg)
+
 ## Overview
 
 By Maja Voje (GTM Strategist). Three pricing lessons from running an AI Products Pricing workshop for a VC — covering value metrics, pricing moodboards, and pricing psychology.

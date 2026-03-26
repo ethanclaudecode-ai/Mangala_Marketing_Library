@@ -4,6 +4,9 @@
 
 ---
 
+![og:image](./media/https_3A_2F_2Fsubstack-post-media_s3_ama_1.png)
+![twitter:image](./media/https_3A_2F_2Fgtmstrategist_substack_com_2.jpg)
+
 ## Overview
 
 By Maja Voje (GTM Strategist). A practical guide to building authentic, verifiable social proof in B2B — moving beyond generic "game-changing" testimonials to proof that actually converts.

@@ -4,6 +4,8 @@
 
 ---
 
+![Content Image](./media/25-the-future-of-seo-is-user-generated-content_1.jpg)
+
 ## The Problem with Traditional SEO
 
 AI is changing the SEO landscape in two ways:

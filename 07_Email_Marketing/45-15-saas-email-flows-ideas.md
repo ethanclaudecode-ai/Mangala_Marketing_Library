@@ -4,6 +4,8 @@
 
 ---
 
+![Featured Image](./media/45-15-saas-email-flows-ideas_1.png)
+
 ## Overview
 
 Different SaaS companies have different business models based on domain, complexity, and ACV. Users fall into categories based on usage and pricing slabs. All of these factor into the user journey and how to plan email sequences.

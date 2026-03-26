@@ -4,6 +4,10 @@
 
 ---
 
+![og:image](./media/65158173687da6b4bb43c5c6_How_20to_20crea_1.png)
+![content image](./media/63d68f62c043ed258f780a4b_Screenshot_20fr_2.png)
+![content image](./media/63d5874d61dbe7795a7af37d_JThtIgR_HSbl2yI_3.png)
+
 ## Overview
 
 A comprehensive guide to creating value propositions specifically for developer tools. Covers positioning, messaging frameworks, and examples from successful dev tool companies.

@@ -4,6 +4,9 @@
 
 ---
 
+![og:image](./media/https_3A_2F_2Fsubstack-post-media_s3_ama_1.png)
+![twitter:image](./media/https_3A_2F_2Fstartupbusinesstips_substa_2.jpg)
+
 ## Overview
 
 By Alex Estner with Stefan Bader (Cello). Comprehensive guide to affiliate referrals in B2B SaaS — a market exceeding $17B in 2023, projected to reach $40B by 2030.

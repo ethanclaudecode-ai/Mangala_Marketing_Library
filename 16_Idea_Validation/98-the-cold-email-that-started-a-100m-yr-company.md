@@ -2,6 +2,11 @@
 
 > Source: https://marketingexamples.com/sales/jason-cohen
 
+![Image](./media/98-the-cold-email-that-started-a-100m-yr-company_0.jpg)
+![Image](./media/98-the-cold-email-that-started-a-100m-yr-company_1.jpg)
+![Image](./media/98-the-cold-email-that-started-a-100m-yr-company_2.jpg)
+![Image](./media/98-the-cold-email-that-started-a-100m-yr-company_3.png)
+
 **February 2010.** Jason Cohen had an idea for a new WordPress hosting service.
 
 He logged onto LinkedIn, searched for WordPress consultants, and sent forty of them the following email.

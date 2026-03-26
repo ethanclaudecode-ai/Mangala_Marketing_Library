@@ -6,6 +6,10 @@
 
 ---
 
+![Image](./media/90-are-you-making-this-website-mistake_0.jpeg)
+![Image](./media/90-are-you-making-this-website-mistake_1.jpg)
+![Image](./media/90-are-you-making-this-website-mistake_3.png)
+
 ## Overview
 
 By Tom Orbach (Marketing Ideas). A quick CRO win: your website's design could be hurting conversions. Three common "distracting" mistakes and how to fix them.

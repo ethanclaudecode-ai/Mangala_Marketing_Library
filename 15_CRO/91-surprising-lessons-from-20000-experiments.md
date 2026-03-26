@@ -6,6 +6,11 @@
 
 ---
 
+![Image](./media/91-surprising-lessons-from-20000-experiments_0.jpg)
+![Image](./media/91-surprising-lessons-from-20000-experiments_1.jpg)
+![Image](./media/91-surprising-lessons-from-20000-experiments_2.jpg)
+![Image](./media/91-surprising-lessons-from-20000-experiments_3.png)
+
 ## Overview
 
 By Kyle Poyar with Andres Glusman (DoWhatWorks CEO, ex-VP Product at Meetup). Data from 20,000+ growth experiments reveals what NOT to do on your website.

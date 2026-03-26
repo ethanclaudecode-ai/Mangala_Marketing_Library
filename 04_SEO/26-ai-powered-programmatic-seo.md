@@ -4,6 +4,9 @@
 
 ---
 
+![Featured Image](./media/26-ai-powered-programmatic-seo_1.png)
+![Social Image](./media/26-ai-powered-programmatic-seo_2.jpg)
+
 ## What is Programmatic SEO?
 
 Programmatic SEO (pSEO) = building thousands of web pages targeting specific long-tail keywords. Examples include Tripadvisor ("best things to do in {city}"), Glassdoor ("{job title} salary"), Zapier ("{App} + {App} integration"), and Wise ("best {currency} exchange rates").

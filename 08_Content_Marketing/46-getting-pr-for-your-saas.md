@@ -4,6 +4,11 @@
 
 ---
 
+![Image](./media/46-getting-pr-for-your-saas_1.jpg)
+![Image](./media/46-getting-pr-for-your-saas_2.png)
+![Image](./media/46-getting-pr-for-your-saas_3.png)
+
+
 ## Overview
 
 Iron from Simple Analytics on how to get PR for your SaaS without spending money — using a "Newsjacking" strategy.

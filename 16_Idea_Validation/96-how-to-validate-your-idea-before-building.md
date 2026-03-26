@@ -4,6 +4,9 @@
 
 ---
 
+![Image](./media/96-how-to-validate-your-idea-before-building_0.png)
+![Image](./media/96-how-to-validate-your-idea-before-building_1.jpg)
+
 ## Overview
 
 By Alex Estner. A step-by-step guide to business idea validation — determining if there's a need for your product and whether people will pay for it.

@@ -4,6 +4,16 @@
 
 ---
 
+![38-how-openphone-used-reddit-to-get-first-1000-customers](./media/38-how-openphone-used-reddit-to-get-first-1000-customers_01.png)
+
+![38-how-openphone-used-reddit-to-get-first-1000-customers](./media/38-how-openphone-used-reddit-to-get-first-1000-customers_02.jpg)
+
+![38-how-openphone-used-reddit-to-get-first-1000-customers](./media/38-how-openphone-used-reddit-to-get-first-1000-customers_03.jpg)
+
+![38-how-openphone-used-reddit-to-get-first-1000-customers](./media/38-how-openphone-used-reddit-to-get-first-1000-customers_04.png)
+
+
+
 ## Why Reddit?
 - It's where innovators and early adopters hang out
 - A company that hasn't "made it" can shine through helpfulness and creativity

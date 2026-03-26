@@ -4,6 +4,9 @@
 
 ---
 
+![Image](./media/85-are-you-leaving-too-much-money-on-the-table_0.jpeg)
+![Image](./media/85-are-you-leaving-too-much-money-on-the-table_1.jpg)
+
 ## Overview
 
 By Maja Voje (GTM Strategist). Three pricing lessons from running an AI Products Pricing workshop — covering value metrics, competition pricing moodboards, and pricing psychology.

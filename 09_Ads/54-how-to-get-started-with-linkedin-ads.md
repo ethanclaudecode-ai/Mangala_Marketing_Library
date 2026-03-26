@@ -4,6 +4,13 @@
 
 ---
 
+![Image](./media/54-how-to-get-started-with-linkedin-ads_1.png)
+![Image](./media/54-how-to-get-started-with-linkedin-ads_2.jpeg)
+![Image](./media/54-how-to-get-started-with-linkedin-ads_3.png)
+![Image](./media/54-how-to-get-started-with-linkedin-ads_4.png)
+![Image](./media/54-how-to-get-started-with-linkedin-ads_5.jpg)
+
+
 ## 10-Point Checklist: Are LinkedIn Ads Right for You?
 
 **Minimum requirements:**

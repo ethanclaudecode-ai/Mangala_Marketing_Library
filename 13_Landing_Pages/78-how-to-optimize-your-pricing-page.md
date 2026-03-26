@@ -6,6 +6,10 @@
 
 ---
 
+![og:image](./media/https_3A_2F_2Fsubstack-post-media_s3_ama_1.png)
+![twitter:image](./media/https_3A_2F_2Fkylepoyar_substack_com_2Fa_2.jpg)
+![content image](./media/https_3A_2F_2Fsubstack-post-media_s3_ama_3.png)
+
 ## Overview
 
 By Kyle Poyar. Practical tips for designing a pricing page that converts — based on testing across many SaaS companies.

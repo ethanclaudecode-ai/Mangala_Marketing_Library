@@ -6,6 +6,9 @@ By Kate Syuma (Growthmates.news). Join 5,500+ Product, Design, and Growth people
 
 ---
 
+![100 no time for research 3 high speed methods hero image](./media/100-no-time-for-research-3-high-speed-methods_1.png)
+![100 no time for research 3 high speed methods image 2](./media/100-no-time-for-research-3-high-speed-methods_2.jpg)
+
 ## Method 1: Account Research (Before User Research)
 
 For B2B products, build a deep understanding of your ICP at the **account level** first.

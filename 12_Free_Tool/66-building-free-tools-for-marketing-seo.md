@@ -4,6 +4,10 @@
 
 ---
 
+![content image](./media/google-keyword-planner_D427VYjD_1ct2nX_1.webp)
+![content image](./media/ahrefs-keyword-difficulty_D9r8fmft_1oOTS_2.webp)
+![content image](./media/all-tools_B8hJwTVC_ZGPMHJ_3.webp)
+
 ## Overview
 
 Dmytro Krasun (founder of ScreenshotOne) shares his real experience building free tools for SEO marketing — with honest data showing it didn't convert to paying customers.

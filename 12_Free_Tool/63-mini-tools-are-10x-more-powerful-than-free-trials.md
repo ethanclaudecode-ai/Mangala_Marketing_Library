@@ -4,6 +4,10 @@
 
 ---
 
+![og:image](./media/https_3A_2F_2Fsubstack-post-media_s3_ama_1.jpg)
+![twitter:image](./media/https_3A_2F_2Fmarketingideas_substack_co_2.jpg)
+![content image](./media/https_3A_2F_2Fsubstack-post-media_s3_ama_3.png)
+
 ## The Big Idea
 
 Instead of offering a limited free trial of your entire product, give users unlimited free value in one super-specific niche. Build a free mini web app or tool that solves a super-specific problem for your target audience and subtly shows your product's technology.

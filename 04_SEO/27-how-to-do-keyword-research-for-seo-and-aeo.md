@@ -4,6 +4,10 @@
 
 ---
 
+![Content Image](./media/27-how-to-do-keyword-research-for-seo-and-aeo_1.png)
+![Content Image](./media/27-how-to-do-keyword-research-for-seo-and-aeo_2.jpg)
+![Content Image](./media/27-how-to-do-keyword-research-for-seo-and-aeo_3.jpg)
+
 ## Overview
 
 A comprehensive keyword research framework by someone with 10 years of SEO experience (led SEO at Webflow). Distilled into the **APTK Framework**.

@@ -4,6 +4,10 @@
 
 ---
 
+![Image](./media/93-23-more-trial-signups-after-paywall-redesign_1.jpg)
+![Image](./media/93-23-more-trial-signups-after-paywall-redesign_2.png)
+![Image](./media/93-23-more-trial-signups-after-paywall-redesign_3.png)
+
 ## Overview
 
 By Harry Dry (Marketing Examples). A case study showing how transparency in paywall design dramatically improved conversion.

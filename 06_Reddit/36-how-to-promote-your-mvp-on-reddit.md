@@ -4,6 +4,10 @@
 
 ---
 
+![36-how-to-promote-your-mvp-on-reddit](./media/36-how-to-promote-your-mvp-on-reddit_01.png)
+
+
+
 ## Why Reddit
 - ~1 billion unique visitors/month
 - Has become its own search engine — people go to Reddit for answers and recommendations

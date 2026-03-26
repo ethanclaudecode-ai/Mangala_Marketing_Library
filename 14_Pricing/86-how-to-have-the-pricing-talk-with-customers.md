@@ -6,6 +6,9 @@
 
 ---
 
+![Image](./media/86-how-to-have-the-pricing-talk-with-customers_0.png)
+![Image](./media/86-how-to-have-the-pricing-talk-with-customers_1.jpg)
+
 ## Overview
 
 By Kyle Poyar. How to increase average contract value (ACV) by having real customer conversations about willingness-to-pay.

@@ -4,6 +4,9 @@
 
 ---
 
+![Featured Image](./media/21-the-ultimate-seo-guide-for-early-stage-saas_1.png)
+![Social Image](./media/21-the-ultimate-seo-guide-for-early-stage-saas_2.jpg)
+
 ## When SEO Makes Sense for SaaS
 
 SEO works when: people search for your solution category, competitors rank well, you have recurring revenue, you can invest in content, you can tolerate 6-12 month ramp-up.

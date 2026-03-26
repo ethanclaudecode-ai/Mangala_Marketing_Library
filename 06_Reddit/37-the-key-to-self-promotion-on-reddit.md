@@ -4,6 +4,16 @@
 
 ---
 
+![37-the-key-to-self-promotion-on-reddit](./media/37-the-key-to-self-promotion-on-reddit_01.jpg)
+
+![37-the-key-to-self-promotion-on-reddit](./media/37-the-key-to-self-promotion-on-reddit_02.jpg)
+
+![37-the-key-to-self-promotion-on-reddit](./media/37-the-key-to-self-promotion-on-reddit_03.png)
+
+![37-the-key-to-self-promotion-on-reddit](./media/37-the-key-to-self-promotion-on-reddit_04.png)
+
+
+
 ## The Problem
 Most subreddits don't allow self-promotion. The Reddit crowd is tough to impress and most self-promo posts get ignored.
 

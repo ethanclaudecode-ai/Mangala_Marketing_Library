@@ -4,6 +4,11 @@
 
 ---
 
+![Featured Image](./media/42-lifecycle-email-planning-worksheets_1.png)
+![Content Image](./media/42-lifecycle-email-planning-worksheets_2.png)
+![Content Image](./media/42-lifecycle-email-planning-worksheets_3.png)
+![Content Image](./media/42-lifecycle-email-planning-worksheets_4.png)
+
 ## Overview
 
 Free printable worksheets from Userlist for planning SaaS email marketing campaigns. Tailored specifically for SaaS.

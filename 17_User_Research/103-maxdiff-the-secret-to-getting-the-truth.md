@@ -6,6 +6,11 @@ By Asia Orangio (DemandMaven).
 
 ---
 
+![103 maxdiff the secret to getting the truth hero image](./media/103-maxdiff-the-secret-to-getting-the-truth_1.png)
+![103 maxdiff the secret to getting the truth image 2](./media/103-maxdiff-the-secret-to-getting-the-truth_2.png)
+![103 maxdiff the secret to getting the truth image 3](./media/103-maxdiff-the-secret-to-getting-the-truth_3.jpg)
+![103 maxdiff the secret to getting the truth image 4](./media/103-maxdiff-the-secret-to-getting-the-truth_4.png)
+
 ## The Problem with Likert Scales
 
 When asking customers "Which features are most valuable? Rate each 1-5," you end up with **everything appearing equally important**. The difference between 4.73 and 4.45 tells you nothing actionable.

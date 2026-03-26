@@ -4,6 +4,12 @@
 
 ---
 
+![Image](./media/49-how-to-effectively-create-content-for-developers_1.png)
+![Image](./media/49-how-to-effectively-create-content-for-developers_2.png)
+![Image](./media/49-how-to-effectively-create-content-for-developers_3.png)
+![Image](./media/49-how-to-effectively-create-content-for-developers_4.png)
+
+
 ## Overview
 
 By Makara Wang, content lead at Markepear, with inputs from Jennifer, developer advocate at Researchably. Developer content is different — developers don't respond to ads, prefer authentic value-first content.

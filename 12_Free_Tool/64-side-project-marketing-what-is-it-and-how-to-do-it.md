@@ -4,6 +4,11 @@
 
 ---
 
+![og:image](./media/623cfa5bd0a48c062468ecff_webflow-5c5cc9d_1.webp)
+![content image](./media/public_2.jpg)
+![content image](./media/public_3.jpg)
+![content image](./media/public_4.jpg)
+
 ## What is Side Project Marketing?
 
 Building a stand-alone product or service to attract potential customers to your business. Also called "Engineering as Marketing" — using engineering time to create useful tools that get your company in front of potential customers.

@@ -6,6 +6,10 @@
 
 ---
 
+![39-the-storytelling-hack-for-10x-buzz-on-reddit](./media/39-the-storytelling-hack-for-10x-buzz-on-reddit_01.png)
+
+
+
 ## Overview
 
 A creative (and slightly sneaky) Reddit marketing tactic using storytelling in viral subreddits like r/AITA, r/TIFU, and r/TIL.

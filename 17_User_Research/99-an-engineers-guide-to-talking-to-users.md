@@ -2,6 +2,12 @@
 
 > Source: https://posthog.com/newsletter/talk-to-users
 
+---
+
+![An Engineers Guide To Talking To Users hero image](./media/99-an-engineers-guide-to-talking-to-users_1.jpg)
+![An Engineers Guide To Talking To Users image 2](./media/99-an-engineers-guide-to-talking-to-users_2.jpg)
+![An Engineers Guide To Talking To Users image 3](./media/99-an-engineers-guide-to-talking-to-users_3.jpg)
+
 PostHog's theory: the people building products should be as close to people using them as possible.
 
 ## Why Engineers Should Talk to Users

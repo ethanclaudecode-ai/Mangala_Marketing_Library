@@ -6,6 +6,10 @@
 
 ---
 
+![og:image](./media/https_3A_2F_2Fsubstack-post-media_s3_ama_1.jpg)
+![twitter:image](./media/https_3A_2F_2Fkylepoyar_substack_com_2Fa_2.jpg)
+![content image](./media/https_3A_2F_2Fsubstack-post-media_s3_ama_3.jpg)
+
 ## Overview
 
 By Kyle Poyar in collaboration with Stefan Bader (co-founder of Cello). Word-of-mouth and referrals are the most powerful growth channel in consumer startups — in B2B SaaS, the potential hasn't been fully realized.

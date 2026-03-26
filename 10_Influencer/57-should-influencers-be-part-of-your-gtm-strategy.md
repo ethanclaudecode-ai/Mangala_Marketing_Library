@@ -4,6 +4,13 @@
 
 ---
 
+![Image](./media/57-should-influencers-be-part-of-your-gtm-strategy_1.png)
+![Image](./media/57-should-influencers-be-part-of-your-gtm-strategy_2.png)
+![Image](./media/57-should-influencers-be-part-of-your-gtm-strategy_3.png)
+![Image](./media/57-should-influencers-be-part-of-your-gtm-strategy_4.jpeg)
+![Image](./media/57-should-influencers-be-part-of-your-gtm-strategy_5.jpg)
+
+
 ## Overview
 
 Comprehensive guide by Maja Voje on B2B influencer marketing, covering 8 types of influencer collaborations, tools, selection criteria, and campaign management best practices.

@@ -4,6 +4,10 @@
 
 ---
 
+![og:image](./media/https_3A_2F_2Fbucketeer-e05bbc84-baa3-43_1.png)
+![twitter:image](./media/https_3A_2F_2Fmkt1_substack_com_2Fapi_2F_2.jpg)
+![content image](./media/https_3A_2F_2Fbucketeer-e05bbc84-baa3-43_3.png)
+
 ## Overview
 
 A comprehensive guide to SaaS homepage copywriting by Emily Kramer (MKT1). The homepage is the most important page on your website — it shapes first impressions, drives key conversions, and should consistently rank for high-intent search terms.

@@ -4,6 +4,9 @@
 
 ---
 
+![Image](./media/95-the-7-day-business-idea-validation-framework_0.jpeg)
+![Image](./media/95-the-7-day-business-idea-validation-framework_1.jpg)
+
 ## Overview
 
 By Maja Voje (GTM Strategist). Can you build a prototype, get 100+ relevant users to test it, and find insights to narrow your value proposition in less than a week? This framework says yes.

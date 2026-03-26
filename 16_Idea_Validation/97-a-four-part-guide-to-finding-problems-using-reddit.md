@@ -6,6 +6,9 @@ A four-part guide to finding problems your customers will pay you to solve using
 
 ---
 
+![Image](./media/97-a-four-part-guide-to-finding-problems-using-reddit_1.png)
+![Image](./media/97-a-four-part-guide-to-finding-problems-using-reddit_2.jpeg)
+
 ## Part 1: Finding Real Customer Problems in the Wild
 
 Learn how to discover where your potential customers are already having authentic conversations about their problems.

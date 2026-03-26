@@ -6,6 +6,11 @@ By James Hawkins, CEO of PostHog. Based on 6 pivots, growing to $MM revenue, and
 
 ---
 
+![113 the product market fit game hero image](./media/113-the-product-market-fit-game_1.jpeg)
+![113 the product market fit game image 2](./media/113-the-product-market-fit-game_2.jpg)
+![113 the product market fit game image 3](./media/113-the-product-market-fit-game_3.jpg)
+![113 the product market fit game image 4](./media/113-the-product-market-fit-game_4.jpg)
+
 ## The 5 Levels
 
 Finding PMF is like snakes and ladders. Complete all five to win.

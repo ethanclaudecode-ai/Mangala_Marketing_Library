@@ -4,6 +4,10 @@
 
 ---
 
+![og:image](./media/https_3A_2F_2Fsubstack-post-media_s3_ama_1.png)
+![twitter:image](./media/https_3A_2F_2Fstartupbusinesstips_substa_2.jpg)
+![content image](./media/https_3A_2F_2Fsubstack-post-media_s3_ama_3.png)
+
 ## Overview
 
 Comprehensive guide to building a SaaS messaging framework that drives GTM success. Messaging is the foundation of all marketing — define it first, then build everything else.

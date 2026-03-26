@@ -4,6 +4,9 @@
 
 ---
 
+![Featured Image](./media/41-saas-email-marketing-strategy_1.jpg)
+![Content Image](./media/41-saas-email-marketing-strategy_2.png)
+
 ## Why SaaS Email is 3x More Complex
 
 SaaS email includes marketing, lifecycle, AND transactional email. The game just begins after a lead becomes a customer — you need to onboard, help succeed, and maintain relationships through the entire lifecycle.

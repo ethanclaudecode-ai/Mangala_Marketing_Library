@@ -6,6 +6,9 @@
 
 ---
 
+![Image](./media/47-you-need-a-better-content-strategy_1.jpg)
+![Image](./media/47-you-need-a-better-content-strategy_2.jpeg)
+
 ## Why SaaS Content Marketing Struggles
 - Organic search under scrutiny
 - Organic reach on LinkedIn/Twitter is down

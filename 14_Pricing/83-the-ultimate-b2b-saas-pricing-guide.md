@@ -4,6 +4,9 @@
 
 ---
 
+![Image](./media/83-the-ultimate-b2b-saas-pricing-guide_0.png)
+![Image](./media/83-the-ultimate-b2b-saas-pricing-guide_1.jpg)
+
 ## Overview
 
 By Alex Estner. Comprehensive guide covering 5 steps to SaaS pricing, 10+ pricing fundamentals, 6 pricing examples, and pricing psychology tips.

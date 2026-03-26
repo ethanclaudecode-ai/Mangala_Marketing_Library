@@ -6,6 +6,10 @@ By Rahul Vohra, founder and CEO of Superhuman.
 
 ---
 
+![102 how superhuman uuilt an engine to find product market fit hero image](./media/102-how-superhuman-built-an-engine-to-find-product-market-fit_1.jpg)
+![102 how superhuman uuilt an engine to find product market fit image 2](./media/102-how-superhuman-built-an-engine-to-find-product-market-fit_2.jpg)
+![102 how superhuman uuilt an engine to find product market fit image 3](./media/102-how-superhuman-built-an-engine-to-find-product-market-fit_3.jpg)
+
 ## The Problem: Measuring Product-Market Fit
 
 All definitions of PMF (Paul Graham, Sam Altman, Marc Andreessen) were vivid but **lagging indicators** — by the time you feel it, you already have it. Superhuman was pre-launch with no clear way to measure their position.

@@ -4,6 +4,8 @@
 
 ---
 
+![Featured Image](./media/43-how-to-optimize-an-email-automation_1.jpg)
+
 ## Overview
 
 A practical guide to optimizing email automations using an audit-based approach rather than starting from scratch.

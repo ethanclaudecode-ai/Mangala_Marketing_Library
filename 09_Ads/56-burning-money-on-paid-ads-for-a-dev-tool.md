@@ -4,6 +4,9 @@
 
 ---
 
+![Image](./media/56-burning-money-on-paid-ads-for-a-dev-tool_1.jpeg)
+
+
 ## General Misconceptions
 
 ### Paid ads ≠ marketing

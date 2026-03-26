@@ -10,6 +10,11 @@ Product surveys need a goal — improving a feature, optimizing critical flows, 
 
 ---
 
+![101 how to write great product survey questions hero image](./media/101-how-to-write-great-product-survey-questions_1.jpeg)
+![101 how to write great product survey questions image 2](./media/101-how-to-write-great-product-survey-questions_2.jpg)
+![101 how to write great product survey questions image 3](./media/101-how-to-write-great-product-survey-questions_3.jpg)
+![101 how to write great product survey questions image 4](./media/101-how-to-write-great-product-survey-questions_4.jpg)
+
 ## 5 Principles of Good Product Survey Questions
 
 1. **Don't ask questions you know the answer to** — Get insights from analytics first

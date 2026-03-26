@@ -4,6 +4,12 @@
 
 ---
 
+![Image](./media/58-how-clerk-partners-with-youtubes-dev-community_1.png)
+![Image](./media/58-how-clerk-partners-with-youtubes-dev-community_2.png)
+![Image](./media/58-how-clerk-partners-with-youtubes-dev-community_3.png)
+![Image](./media/58-how-clerk-partners-with-youtubes-dev-community_4.jpg)
+
+
 ## Overview
 
 How Clerk (auth product) built a YouTube creator program that drove 30% increase in signups and the strongest installation rate of any channel. With guidance from HyperGrowth Partners and Gonto.

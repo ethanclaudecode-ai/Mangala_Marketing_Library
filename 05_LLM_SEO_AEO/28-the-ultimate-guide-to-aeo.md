@@ -4,6 +4,9 @@
 
 ---
 
+![Content Image](./media/28-the-ultimate-guide-to-aeo_1.png)
+![Content Image](./media/28-the-ultimate-guide-to-aeo_2.png)
+
 ## Overview
 
 Ethan Smith (CEO of Graphite, the leading SEO growth agency) on AEO — getting your product to show up in ChatGPT/Claude/Gemini/Perplexity answers. He discovered that **ChatGPT traffic converts 6x better than Google search**.

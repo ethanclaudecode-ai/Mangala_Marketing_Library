@@ -6,6 +6,11 @@ By James Hawkins, CEO of PostHog. From idea to 1,000 users in ~5 months.
 
 ---
 
+![111 how posthog got first 1000 users hero image](./media/111-how-posthog-got-first-1000-users_1.jpeg)
+![111 how posthog got first 1000 users image 2](./media/111-how-posthog-got-first-1000-users_2.jpg)
+![111 how posthog got first 1000 users image 3](./media/111-how-posthog-got-first-1000-users_3.jpg)
+![111 how posthog got first 1000 users image 4](./media/111-how-posthog-got-first-1000-users_4.jpg)
+
 ## The Setup: One-Month Plan
 
 Goal: Find out if people disliked existing product analytics tools enough to try theirs.

@@ -6,6 +6,9 @@ By Zevi Reinitz. Grew Preevy (open-source tool) to 1,500+ stars in 12 weeks.
 
 ---
 
+![107 the ultimate playuook for getting more githuu stars hero image](./media/107-the-ultimate-playbook-for-getting-more-github-stars_1.jpeg)
+![107 the ultimate playuook for getting more githuu stars image 2](./media/107-the-ultimate-playbook-for-getting-more-github-stars_2.jpeg)
+
 ## Why GitHub Stars Matter
 
 - Stars = **credibility and trustworthiness**

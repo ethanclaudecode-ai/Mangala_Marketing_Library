@@ -4,6 +4,10 @@
 
 ---
 
+![og:image](./media/https_3A_2F_2Fsubstack-post-media_s3_ama_1.png)
+![twitter:image](./media/https_3A_2F_2Felenaverna_substack_com_2F_2.jpg)
+![content image](./media/https_3A_2F_2Fsubstack-post-media_s3_ama_3.png)
+
 ## Overview
 
 By Elena Verna (Growth expert, ex-Miro). Comprehensive guide to pricing page design with teardowns, benchmarks, and best practices.

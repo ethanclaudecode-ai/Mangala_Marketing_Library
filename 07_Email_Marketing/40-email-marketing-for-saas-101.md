@@ -4,6 +4,11 @@
 
 ---
 
+![Featured Image](./media/40-email-marketing-for-saas-101_1.png)
+![Content Image](./media/40-email-marketing-for-saas-101_2.png)
+![Content Image](./media/40-email-marketing-for-saas-101_3.png)
+![Content Image](./media/40-email-marketing-for-saas-101_4.png)
+
 ## Overview
 
 Comprehensive guide to SaaS email marketing with expert advice from Maggie Glascott (Buffer), Jimmy Kim (eCom Email Marketer), and Tony Varghese (beehiiv).

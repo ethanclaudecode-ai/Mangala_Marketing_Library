@@ -4,6 +4,9 @@
 
 ---
 
+![Content Image](./media/22-seo-strategy-from-simple-analytics_1.png)
+![Content Image](./media/22-seo-strategy-from-simple-analytics_2.png)
+
 ## Context
 
 By Iron from Simple Analytics ($35K MRR, 1350+ users, team of two, zero VC funding). Covers Phase 2: building long-term growth strategies after gaining initial traction.

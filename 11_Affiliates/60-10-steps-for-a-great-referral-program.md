@@ -4,6 +4,10 @@
 
 ---
 
+![og:image](./media/https_3A_2F_2Fsubstack-post-media_s3_ama_1.jpg)
+![twitter:image](./media/https_3A_2F_2Fthegrowthmind_substack_com_2.jpg)
+![content image](./media/https_3A_2F_2Fsubstack-post-media_s3_ama_3.jpg)
+
 ## Overview
 
 Step-by-step framework for building an efficient and viable referral program, based on examples from Dropbox, PayPal, Morning Brew, Uber, Deliveroo, and Trade Republic.

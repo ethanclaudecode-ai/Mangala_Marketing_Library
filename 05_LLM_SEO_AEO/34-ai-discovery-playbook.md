@@ -6,6 +6,10 @@
 
 ---
 
+![Featured Image](./media/34-ai-discovery-playbook_1.png)
+
+
+
 ## Case Study: Docebo (Publicly Traded LMS)
 
 AI discovery accounts for 12.7% of Docebo's high-intent leads, up 429% over the past year. Built with just one dedicated team member.

@@ -4,6 +4,11 @@
 
 ---
 
+![Featured Image](./media/23-non-obvious-seo-advice-for-startups_1.jpg)
+![Content Image](./media/23-non-obvious-seo-advice-for-startups_2.jpg)
+![Content Image](./media/23-non-obvious-seo-advice-for-startups_3.jpg)
+![Content Image](./media/23-non-obvious-seo-advice-for-startups_4.jpg)
+
 ## 9 Non-Obvious SEO Principles
 
 ### 1. Do Defensive SEO (Don't Let Others Rank for Your Stuff)

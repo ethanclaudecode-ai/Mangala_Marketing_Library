@@ -6,6 +6,10 @@ By PostHog team. Grew from nothing to tens of thousands of users and millions in
 
 ---
 
+![109 u2u startup marketing for noous hero image](./media/109-b2b-startup-marketing-for-noobs_1.jpg)
+![109 u2u startup marketing for noous image 2](./media/109-b2b-startup-marketing-for-noobs_2.jpg)
+![109 u2u startup marketing for noous image 3](./media/109-b2b-startup-marketing-for-noobs_3.jpg)
+
 ## Lesson 1: Focus on What Matters
 
 Break work into tiers:

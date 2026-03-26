@@ -4,6 +4,9 @@
 
 ---
 
+![og:image](./media/https_3A_2F_2Fsubstack-post-media_s3_ama_1.png)
+![twitter:image](./media/https_3A_2F_2Fstartupbusinesstips_substa_2.jpg)
+
 ## Overview
 
 By Alex Estner & Romana Kuts. Comprehensive guide to getting testimonials, creating case studies, and using them across your GTM motion.

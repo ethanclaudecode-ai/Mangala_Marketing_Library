@@ -6,6 +6,10 @@
 
 ---
 
+![Featured Image](./media/29-how-to-get-recommended-by-chatgpt_1.png)
+
+
+
 ## The Opportunity
 
 ChatGPT has 1 billion active users and was the 5th most-visited website in the world (June 2025). Usage is up to 2.5 billion prompts/day, catching up to Google's 14 billion daily searches. Google AI Overviews appear in 13% of all searches (up 2x since January).

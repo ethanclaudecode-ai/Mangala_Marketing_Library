@@ -4,6 +4,12 @@
 
 ---
 
+![Image](./media/52-how-to-get-started-with-google-ads-for-saas_1.jpeg)
+![Image](./media/52-how-to-get-started-with-google-ads-for-saas_2.jpeg)
+![Image](./media/52-how-to-get-started-with-google-ads-for-saas_3.jpg)
+![Image](./media/52-how-to-get-started-with-google-ads-for-saas_4.png)
+
+
 ## When to Start with Google Ads
 
 Google Ads should NOT be among your initial channels — it's best after initial traction. Great when:

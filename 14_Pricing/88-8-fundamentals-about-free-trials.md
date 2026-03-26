@@ -4,6 +4,9 @@
 
 ---
 
+![Image](./media/88-8-fundamentals-about-free-trials_0.png)
+![Image](./media/88-8-fundamentals-about-free-trials_1.jpg)
+
 ## Overview
 
 By Alex Estner. A practical guide to free trial fundamentals for product-led growth (PLG) SaaS companies, with examples from Lemlist, Veed, Miro, and others.

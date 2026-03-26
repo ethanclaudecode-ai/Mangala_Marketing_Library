@@ -4,6 +4,8 @@
 
 ---
 
+![Featured Image](./media/31-how-vercel-is-adapting-seo-for-llms_1.png)
+
 ## The Shift
 
 AI-first interfaces like ChatGPT and Google AI Overviews now answer questions before users ever click a link. ChatGPT refers ~10% of new Vercel signups (up from 4.8% previous month, 1% six months ago). Google AI Overviews reduce clicks by up to 34.5%.

@@ -4,6 +4,11 @@
 
 ---
 
+![Featured Image](./media/44-how-posthog-built-onboarding-email-flow_1.jpg)
+![Content Image](./media/44-how-posthog-built-onboarding-email-flow_2.jpg)
+![Content Image](./media/44-how-posthog-built-onboarding-email-flow_3.jpg)
+![Content Image](./media/44-how-posthog-built-onboarding-email-flow_4.jpg)
+
 ## Overview
 
 PostHog's iterative journey through 7 major versions of their email onboarding flow — a rare look at real performance data and lessons learned over years.

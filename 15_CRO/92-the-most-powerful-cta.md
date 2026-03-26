@@ -4,6 +4,10 @@
 
 ---
 
+![Image](./media/92-the-most-powerful-cta_0.jpeg)
+![Image](./media/92-the-most-powerful-cta_1.jpg)
+![Image](./media/92-the-most-powerful-cta_3.png)
+
 ## Overview
 
 By Tom Orbach (Marketing Ideas). The best CTA isn't about the button text — it's about what happens after clicking.

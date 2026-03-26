@@ -4,6 +4,9 @@
 
 ---
 
+![Featured Image](./media/24-use-case-led-seo-strategy_1.png)
+![Social Image](./media/24-use-case-led-seo-strategy_2.jpg)
+
 ## The Core Idea
 
 Google rewards any experience that allows users to "do the thing" instead of "learning about how to do the thing." Use-case-led SEO = building interactive tools (calculators, generators, quizzes) at the intersection of product marketing and SEO.

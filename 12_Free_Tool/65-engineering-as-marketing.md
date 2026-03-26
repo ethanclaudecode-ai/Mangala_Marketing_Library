@@ -4,6 +4,10 @@
 
 ---
 
+![og:image](./media/https_3A_2F_2Fsubstack-post-media_s3_ama_1.jpg)
+![twitter:image](./media/https_3A_2F_2Fthegrowthmind_substack_com_2.jpg)
+![content image](./media/https_3A_2F_2Fsubstack-post-media_s3_ama_3.jpg)
+
 ## What Is It?
 
 Capitalizing on engineering capacities to build tools that generate awareness and acquire new users. Like lead magnets, but technical tools instead of content pieces.

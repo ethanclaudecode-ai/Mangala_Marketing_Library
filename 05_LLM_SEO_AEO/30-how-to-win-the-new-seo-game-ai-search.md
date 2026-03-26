@@ -4,6 +4,9 @@
 
 ---
 
+![Featured Image](./media/30-how-to-win-the-new-seo-game-ai-search_1.png)
+![Social Image](./media/30-how-to-win-the-new-seo-game-ai-search_2.jpg)
+
 ## Overview
 
 By Jairo Guerrero, founder of Organic Hackers. Real-world case study: grew 5x daily organic traffic and 30% more leads for a 50M+ tech company. Content ranked #1 on AI Overviews in less than 24 hours.

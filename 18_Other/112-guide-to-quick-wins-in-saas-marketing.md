@@ -6,6 +6,11 @@ By Tom Orbach (Head of Growth Marketing at Wiz, Forbes 30 Under 30). Guest post 
 
 ---
 
+![112 guide to quick wins in saas marketing hero image](./media/112-guide-to-quick-wins-in-saas-marketing_1.jpg)
+![112 guide to quick wins in saas marketing image 2](./media/112-guide-to-quick-wins-in-saas-marketing_2.png)
+![112 guide to quick wins in saas marketing image 3](./media/112-guide-to-quick-wins-in-saas-marketing_3.jpg)
+![112 guide to quick wins in saas marketing image 4](./media/112-guide-to-quick-wins-in-saas-marketing_4.jpg)
+
 ## What Makes a Quick Win?
 - 🎯 High success rate
 - 💰 Low effort & budget

@@ -6,6 +6,8 @@ From Deploy Empathy, a practical guide to interviewing customers.
 
 ---
 
+![104 customer interview script discovery phase hero image](./media/104-customer-interview-script-discovery-phase_1.jpg)
+
 ## Goal of Discovery Interviews
 
 Figure out whether the problem you think exists actually exists for others, and whether your conceptualization matches your potential customers'.

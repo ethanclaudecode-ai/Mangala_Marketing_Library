@@ -4,6 +4,8 @@
 
 ---
 
+![Content Image](./media/32-how-tally-turned-ai-into-their-top-acquisition-source_1.png)
+
 ## Overview
 
 Interview with Marie Martens, co-founder of Tally (free form builder, 200K+ businesses). AI search results became Tally's largest acquisition channel. They grew from $2M to $3M ARR in 4 months largely driven by AI.

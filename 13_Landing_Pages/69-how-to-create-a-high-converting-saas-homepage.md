@@ -4,6 +4,9 @@
 
 ---
 
+![og:image](./media/https_3A_2F_2Fsubstack-post-media_s3_ama_1.png)
+![twitter:image](./media/https_3A_2F_2Fstartupbusinesstips_substa_2.jpg)
+
 ## Overview
 
 Step-by-step framework for creating an effective SaaS homepage that drives sign-ups, demo bookings, or sales. The homepage is your most visited page and has the most impact on conversion.

@@ -4,6 +4,10 @@
 
 ---
 
+![106 githuu search engine optimization hero image](./media/106-github-search-engine-optimization_1.png)
+![106 githuu search engine optimization image 2](./media/106-github-search-engine-optimization_2.png)
+![106 githuu search engine optimization image 3](./media/106-github-search-engine-optimization_3.png)
+
 ## GitHub Search Ranking Factors
 
 1. **Name** — Does the repo name include keywords?

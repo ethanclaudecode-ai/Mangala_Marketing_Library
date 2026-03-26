@@ -4,6 +4,13 @@
 
 ---
 
+![Image](./media/53-the-no-fluff-linkedin-ads-playbook_1.png)
+![Image](./media/53-the-no-fluff-linkedin-ads-playbook_2.png)
+![Image](./media/53-the-no-fluff-linkedin-ads-playbook_3.png)
+![Image](./media/53-the-no-fluff-linkedin-ads-playbook_4.jpeg)
+![Image](./media/53-the-no-fluff-linkedin-ads-playbook_5.jpg)
+
+
 ## By Karola Karlson (Growth Strategist, Ex-Bolt Marketing Lead)
 
 ### When to Consider LinkedIn Ads

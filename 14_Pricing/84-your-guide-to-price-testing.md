@@ -6,6 +6,9 @@
 
 ---
 
+![Image](./media/84-your-guide-to-price-testing_0.png)
+![Image](./media/84-your-guide-to-price-testing_1.jpg)
+
 ## Overview
 
 By Kyle Poyar with Abel Riboulot (Corrily CEO). Data-driven guide to pricing experiments based on millions of users across the globe. Features never-before-seen experimental data.

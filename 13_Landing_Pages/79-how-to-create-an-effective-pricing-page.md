@@ -4,6 +4,9 @@
 
 ---
 
+![og:image](./media/https_3A_2F_2Fsubstack-post-media_s3_ama_1.png)
+![twitter:image](./media/https_3A_2F_2Fmkt1_substack_com_2Fapi_2F_2.jpg)
+
 ## Overview
 
 By Emily Kramer (MKT1). Practical guide to pricing page design with examples and best practices. A well-structured pricing page helps prospects find the right plan and increases conversion.

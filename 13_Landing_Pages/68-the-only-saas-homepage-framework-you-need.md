@@ -6,6 +6,9 @@
 
 ---
 
+![og:image](./media/https_3A_2F_2Fsubstack-post-media_s3_ama_1.png)
+![twitter:image](./media/https_3A_2F_2Fkylepoyar_substack_com_2Fa_2.jpg)
+
 ## Overview
 
 By Anthony Pierri (Fletch PMM), with 4 framework variations for SaaS homepages based on market maturity and positioning strategy. This is the #1 most-shared post in Growth Unhinged history.

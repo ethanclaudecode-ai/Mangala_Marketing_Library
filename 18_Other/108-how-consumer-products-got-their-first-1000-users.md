@@ -6,6 +6,10 @@ By Lenny Rachitsky. Part 4 of 6-part series.
 
 ---
 
+![108 how consumer products got their first 1000 users hero image](./media/108-how-consumer-products-got-their-first-1000-users_1.png)
+![108 how consumer products got their first 1000 users image 2](./media/108-how-consumer-products-got-their-first-1000-users_2.png)
+![108 how consumer products got their first 1000 users image 3](./media/108-how-consumer-products-got-their-first-1000-users_3.jpg)
+
 ## The 7 Reliable Ways to Find Your First 1,000 Users
 
 1. **Reach out to friends and colleagues**

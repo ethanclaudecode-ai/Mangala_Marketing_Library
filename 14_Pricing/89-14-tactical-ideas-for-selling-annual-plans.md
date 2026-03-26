@@ -6,6 +6,10 @@
 
 ---
 
+![Image](./media/89-14-tactical-ideas-for-selling-annual-plans_0.png)
+![Image](./media/89-14-tactical-ideas-for-selling-annual-plans_1.jpg)
+![Image](./media/89-14-tactical-ideas-for-selling-annual-plans_4.png)
+
 ## Overview
 
 By Kyle Poyar. Practical tactics to increase annual plan adoption based on advice from growth leaders at Canva, Duolingo, Grammarly, Pleo, and more.

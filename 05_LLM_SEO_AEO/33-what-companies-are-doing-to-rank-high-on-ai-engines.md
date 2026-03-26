@@ -4,6 +4,9 @@
 
 ---
 
+![Featured Image](./media/33-what-companies-are-doing-to-rank-high-on-ai-engines_1.png)
+![Social Image](./media/33-what-companies-are-doing-to-rank-high-on-ai-engines_2.jpg)
+
 ## The New Rules of GEO
 
 ### From clicks → citations

@@ -4,6 +4,10 @@
 
 ---
 
+![115 how to create a good githuu readme hero image](./media/115-how-to-create-a-good-github-readme_1.png)
+![115 how to create a good githuu readme image 2](./media/115-how-to-create-a-good-github-readme_2.png)
+![115 how to create a good githuu readme image 3](./media/115-how-to-create-a-good-github-readme_3.png)
+
 ## Default Readme Structure
 
 1. **Banner** — Logo + Tagline + Visual

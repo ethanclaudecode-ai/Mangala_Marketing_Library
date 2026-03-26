@@ -4,6 +4,12 @@
 
 ---
 
+![Image](./media/59-five-pillars-of-successful-influencer-marketing_1.jpeg)
+![Image](./media/59-five-pillars-of-successful-influencer-marketing_2.jpeg)
+![Image](./media/59-five-pillars-of-successful-influencer-marketing_3.jpeg)
+![Image](./media/59-five-pillars-of-successful-influencer-marketing_4.jpg)
+
+
 ## Overview
 
 By Maja Voje (GTM Strategist), based on 30+ influencer collaborations. 68% of B2B marketers say influencer marketing drives higher-quality leads than any other paid channel.

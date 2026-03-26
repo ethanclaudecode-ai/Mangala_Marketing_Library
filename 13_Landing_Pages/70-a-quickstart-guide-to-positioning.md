@@ -4,6 +4,10 @@
 
 ---
 
+![og:image](./media/https_3A_2F_2Fbucketeer-e05bbc84-baa3-43_1.png)
+![twitter:image](./media/https_3A_2F_2Flenny_substack_com_2Fapi_2_2.jpg)
+![content image](./media/https_3A_2F_2Fbucketeer-e05bbc84-baa3-43_3.jpg)
+
 ## What is Positioning?
 
 "Positioning defines how your product is a leader at delivering something that a well-defined set of customers cares a lot about."

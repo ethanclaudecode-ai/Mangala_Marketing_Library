@@ -6,6 +6,10 @@ By Ian Vanagas, PostHog. Based on growing PostHog from nothing to 100K+ users.
 
 ---
 
+![114 40 things weve learned auout marketing for developers hero image](./media/114-40-things-weve-learned-about-marketing-for-developers_1.png)
+![114 40 things weve learned auout marketing for developers image 2](./media/114-40-things-weve-learned-about-marketing-for-developers_2.jpg)
+![114 40 things weve learned auout marketing for developers image 3](./media/114-40-things-weve-learned-about-marketing-for-developers_3.png)
+
 ## Brand & Philosophy
 
 1. If you wouldn't be proud to share your marketing with a friend, don't do it

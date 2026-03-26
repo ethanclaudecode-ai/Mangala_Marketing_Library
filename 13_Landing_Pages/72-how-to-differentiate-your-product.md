@@ -6,6 +6,9 @@
 
 ---
 
+![og:image](./media/https_3A_2F_2Fsubstack-post-media_s3_ama_1.png)
+![twitter:image](./media/https_3A_2F_2Fkylepoyar_substack_com_2Fa_2.jpg)
+
 ## Overview
 
 Part 2 of Anthony Pierri's positioning framework. Covers choosing differentiation strategy: binary differentiation vs. differentiation by degree.

@@ -4,6 +4,9 @@
 
 ---
 
+![og:image](./media/https_3A_2F_2Fsubstack-post-media_s3_ama_1.png)
+![twitter:image](./media/https_3A_2F_2Fstartupbusinesstips_substa_2.jpg)
+
 ## Overview
 
 Comprehensive guide to building a high-converting SaaS pricing page. The pricing page is often the most visited page on your site and directly impacts conversion.
